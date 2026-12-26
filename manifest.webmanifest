@@ -2,7 +2,8 @@
   "id": "./",
   "name": "BLOCK BREAKER",
   "short_name": "BLOCK BREAKER",
-  "description": "لعبة تكسير البلوكات والكرات",
+  "description":"A colorful 2D block 
+  breaking arcade game.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
