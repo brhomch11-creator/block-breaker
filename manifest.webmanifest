@@ -2,8 +2,7 @@
   "id": "./",
   "name": "BLOCK BREAKER",
   "short_name": "BLOCK BREAKER",
-  "description": "A colorful 2D block 
-  breaking arcade game.",
+  "description": "A colorful 2D block",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
